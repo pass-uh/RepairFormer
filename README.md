@@ -1,7 +1,6 @@
 # RepairFormer
 
-Simple artifact guide for collecting data, preparing boundary repair examples,
-training CodeT5, and running repair inference.
+Artifact guide for collecting data, training, and running RepairFormer inference.
 
 ## Installation
 
@@ -27,7 +26,7 @@ pip install -r requirements.txt
 ```
 
 
-## Fast Path
+## Artifact Files
 
 For full evaluation or training, place the separately stored artifact folders at:
 
@@ -35,6 +34,9 @@ For full evaluation or training, place the separately stored artifact folders at
 checkpoint/
 data/
 ```
+
+Dataset is available
+[here](https://uofh-my.sharepoint.com/:f:/g/personal/opaul_cougarnet_uh_edu/IgBqEbusxErvQ44sVu3pYL9KAa_TaOxd-3gR6j3BMevNmw8?e=V5OJX9).
 
 The tiny demo data under `examples/demo_test_data` is included in this repository.
 
