@@ -165,3 +165,7 @@ This creates:
 - `epsilonrepair_compat.py`: provides EpsilonRepair-style oracle boundary helpers.
 - `train.py`: trains the boundary repair model.
 - `inference.py`: runs repair inference on invalid files.
+
+## Demo Video
+
+https://youtu.be/rwzyFOTCmOI
