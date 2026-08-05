@@ -169,3 +169,7 @@ This creates:
 ## Demo Video
 
 https://youtu.be/rwzyFOTCmOI
+
+## Archived Version
+
+https://doi.org/10.5281/zenodo.20956508
